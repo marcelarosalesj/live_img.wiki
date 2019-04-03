@@ -10,3 +10,6 @@ http://cdimage.ubuntu.com/ubuntu-base/releases/16.04.6/release/?C=M;O=D
 
 **Systemd and Containers: An Introduction to systemd-nspawn**  
 https://blog.selectel.com/systemd-containers-introduction-systemd-nspawn/
+
+**Avoid Dependency Hell using a Local apt Repository**  
+https://www.linux.com/learn/create-your-own-local-apt-repository-avoid-dependency-hell
